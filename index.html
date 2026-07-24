@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Robotics Supply Chain | LBC Research</title>
+<meta name="description" content="Who makes the parts, who owns the moat, and what the market has not priced yet. LBC Global Industry Research, July 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="nav-inner">
+    <span class="brand">LBC<span class="brand-dot">.</span>RESEARCH</span>
+    <div class="nav-links">
+      <a href="#race">The Race</a>
+      <a href="#forecast">Forecasts</a>
+      <a href="#chain">Value Chain</a>
+      <a href="#bom">The Robot's Wallet</a>
+      <a href="#pricing">Priced vs Not</a>
+      <a href="#list">The List</a>
+    </div>
+    <a class="pdf-btn" href="Robotics_Supply_Chain_LBC_Jul2026.pdf" download>PDF ↓</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <p class="kicker">Global Industry Research · 24 July 2026</p>
+  <h1>The Robotics<br><em>Supply Chain</em></h1>
+  <p class="hero-sub">Who makes the parts. Who owns the moat.<br>And what the market has not priced yet.</p>
+  <div class="stat-strip">
+    <div class="stat"><span class="stat-n">542k</span><span class="stat-l">industrial robots installed in 2024</span></div>
+    <div class="stat"><span class="stat-n">54%</span><span class="stat-l">of them went to China</span></div>
+    <div class="stat"><span class="stat-n">~400x</span><span class="stat-l">earnings paid for the most hyped component stock</span></div>
+    <div class="stat gold"><span class="stat-n">6</span><span class="stat-l">critical nodes still priced like old cyclicals</span></div>
+  </div>
+  <div class="scroll-hint">scroll ↓</div>
+</header>
+
+<!-- ============ THE ONE PARAGRAPH ============ -->
+<section class="onepara">
+  <p><strong>The whole report in three sentences.</strong> Robotics is two markets: a mature half-million-unit industrial business that China now dominates, and a humanoid arms race the banks size at $38bn to $5tn. The market has already paid extreme prices for the obvious component stocks. But a robot pays the same physics toll at a dozen gates, and several gates still charge 2019 prices.</p>
+</section>
+
+<!-- ============ SECTION 1: THE RACE ============ -->
+<section id="race" class="section">
+  <div class="sec-head"><span class="sec-no">01</span><h2>The race: China ships, America funds</h2></div>
+  <div class="grid-2">
+    <div class="panel">
+      <h3>Where robots get installed <span class="unit">2024 installations</span></h3>
+      <div id="chart-installs" class="chart tall"></div>
+      <p class="foot">Source: IFR World Robotics 2025. China installed more than the next six countries combined.</p>
+    </div>
+    <div class="panel">
+      <h3>The humanoid scoreboard <span class="unit">July 2026</span></h3>
+      <div class="score-list">
+        <div class="score"><div class="s-who">AgiBot <span class="tick">private</span></div><div class="s-bar"><i style="width:100%"></i></div><div class="s-val">5,100+ shipped 2025 · ~40% global share</div></div>
+        <div class="score"><div class="s-who">UBTech <span class="tick">9880.HK</span></div><div class="s-bar"><i style="width:24%"></i></div><div class="s-val">1,079 sold · humanoid revenue up 22x</div></div>
+        <div class="score"><div class="s-who">Unitree <span class="tick">IPO Jul 26</span></div><div class="s-bar"><i style="width:12%"></i></div><div class="s-val">G1 at $13,500 · ~250 industrial pilots</div></div>
+        <div class="score"><div class="s-who">Figure <span class="tick">$5.6bn</span></div><div class="s-bar"><i style="width:6%"></i></div><div class="s-val">~240 units in April 2026 · works at BMW</div></div>
+        <div class="score dim"><div class="s-who">Tesla Optimus <span class="tick">TSLA</span></div><div class="s-bar"><i class="red" style="width:3%"></i></div><div class="s-val">missed 2025 target by &gt;90% · "still very much R&amp;D"</div></div>
+      </div>
+      <p class="foot">Bars scale to 2025-26 delivered units. The gap between promises and shipments is the point.</p>
+    </div>
+  </div>
+  <div class="takeaway">China runs humanoids as national policy: 100,000 deployed by 2027 is the government target, and the Yangtze River Delta is already the most vertically integrated robot cluster on earth.</div>
+</section>
+
+<!-- ============ SECTION 2: FORECASTS ============ -->
+<section id="forecast" class="section">
+  <div class="sec-head"><span class="sec-no">02</span><h2>How big the street thinks this gets</h2></div>
+  <div class="panel wide">
+    <h3>Humanoid units forecast, log scale <span class="unit">every dot is a bank's published number</span></h3>
+    <div id="chart-tam" class="chart tall"></div>
+    <p class="foot">Sources: Goldman Sachs, Morgan Stanley, Citi, BofA, UBS, 2024-26. These are scenarios, not bookings. The spread between them IS the information: nobody knows, everybody agrees on the direction.</p>
+  </div>
+  <div class="chip-row">
+    <div class="tam-chip"><b>$38bn</b>Goldman · TAM 2035</div>
+    <div class="tam-chip"><b>$5tn</b>Morgan Stanley · economy 2050</div>
+    <div class="tam-chip"><b>$7tn</b>Citi · market 2050</div>
+    <div class="tam-chip"><b>&lt;$17k</b>BofA · unit cost by 2030</div>
+  </div>
+</section>
+
+<!-- ============ SECTION 3: VALUE CHAIN ============ -->
+<section id="chain" class="section">
+  <div class="sec-head"><span class="sec-no">03</span><h2>The value chain, downstream to upstream</h2></div>
+  <p class="sec-lede">A robot is six layers. The further from the customer, the fewer the qualified suppliers, and the stronger the moat. <b>Tap a layer to open it.</b></p>
+  <div id="chain-stack" class="chain-stack"></div>
+  <div class="takeaway">Goldman's core finding: fewer than 10 companies on earth can make high-precision actuator components at automotive quality. That scarcity, not robot brands, is where value concentrates.</div>
+</section>
+
+<!-- ============ SECTION 4: BOM ============ -->
+<section id="bom" class="section">
+  <div class="sec-head"><span class="sec-no">04</span><h2>The robot's wallet: where the money sits</h2></div>
+  <div class="grid-2">
+    <div class="panel">
+      <h3>Humanoid bill of materials <span class="unit">~$35,000 today, midpoint splits</span></h3>
+      <div id="chart-bom" class="chart tall"></div>
+      <p class="foot">Source: BofA, Morgan Stanley, Yole 2025. Actuation is the robot. Ranges in the full PDF.</p>
+    </div>
+    <div class="panel">
+      <h3>Three numbers that matter</h3>
+      <div class="bignum-list">
+        <div class="bignum"><span>~19%</span><p>of Optimus cost is 14 planetary roller screws. Four Western firms make ~80% of world supply. None is a listed pure play.</p></div>
+        <div class="bignum"><span>~17%</span><p>is the two dexterous hands. Their coreless micro-motors: a 70-80% oligopoly of three private firms (Maxon, Faulhaber, Orbray).</p></div>
+        <div class="bignum"><span>2-4 kg</span><p>of rare earth magnet in every humanoid. China makes ~90%. The 2025 export controls stalled Optimus production. This is the one physical constraint.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 5: PRICED VS NOT ============ -->
+<section id="pricing" class="section">
+  <div class="sec-head"><span class="sec-no">05</span><h2>What is priced in, what is not</h2></div>
+  <div class="grid-2">
+    <div class="panel">
+      <h3>One year of stock moves <span class="unit">the hype is already paid for</span></h3>
+      <div id="chart-moves" class="chart taller"></div>
+      <p class="foot">12-month moves to Jul 2026 (MP: calendar 2025). Green ran on the robot story. Red fell despite robot fundamentals.</p>
+    </div>
+    <div class="panel">
+      <h3>Same chain, wildly different prices <span class="unit">trailing P/E</span></h3>
+      <div id="chart-pe" class="chart taller"></div>
+      <p class="foot">The market pays ~400x at one gate of the robot toll road and 24x at the next. Every robot pays both.</p>
+    </div>
+  </div>
+  <div class="takeaway">The sharpest gap in the chain: RoboSense shipped 303,000 robot lidars in 2025, up 1,142%, the most on earth. The stock fell 36% because car lidar pricing masks it.</div>
+</section>
+
+<!-- ============ SECTION 6: THE LIST ============ -->
+<section id="list" class="section">
+  <div class="sec-head"><span class="sec-no">06</span><h2>The list: six setups the market is ignoring</h2></div>
+  <div class="cards" id="setup-cards"></div>
+  <div class="takeaway">The pattern: every one of these is hidden behind a boring cyclical business, an auto downturn, or a holding-company wrapper. That is what "not priced in" actually looks like.</div>
+</section>
+
+<!-- ============ HONESTY + FOOTER ============ -->
+<section class="section honesty">
+  <div class="sec-head"><span class="sec-no">§</span><h2>Honesty box</h2></div>
+  <div class="grid-3">
+    <div class="hcard"><b>Rumor, not fact</b><p>Tesla publishes no Optimus supplier list. The "$685m Sanhua order": both parties declined to confirm. Treat every "exclusive Tesla supplier" as reported, not filed.</p></div>
+    <div class="hcard"><b>Ranges, not precision</b><p>Where sources conflict (Nabtesco share 35-60%, Leaderdrive 30-60%, China robot density), this research shows the range instead of faking a number.</p></div>
+    <div class="hcard"><b>Timeline risk</b><p>Optimus missed 2025 by &gt;90%. Model demand off Chinese factories and warehouses actually deploying, not consumer fantasies.</p></div>
+  </div>
+  <div class="footer-cta">
+    <a class="pdf-btn big" href="Robotics_Supply_Chain_LBC_Jul2026.pdf" download>Download the full 7-page report (PDF)</a>
+  </div>
+  <p class="disclaimer">LBC Global Industry Research, 24 July 2026. Built from six parallel research passes over IFR, Goldman Sachs, Morgan Stanley, Citi, BofA, UBS, company filings and press, all source-tagged in the underlying files. Independent research, not investment advice. Multiples move daily; verify flagged items before acting.</p>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
